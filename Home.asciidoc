@@ -1,1 +1,3 @@
 Welcome to the cerclelatin wiki!
+
+*Ceci* _est_ un test. Ça fonctionne *très bien* !
